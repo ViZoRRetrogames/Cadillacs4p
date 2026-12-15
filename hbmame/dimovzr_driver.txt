@@ -19,9 +19,9 @@ INPUT_PORTS_END
 // ViZoR: Cadillacs and Dinosaurs 4 Players Edition
 ROM_START( dimovzr )
 	ROM_REGION( CODE_SIZE, "maincpu", 0 )
-	ROM_LOAD16_WORD_SWAP( "c25vzr.p1", 0x000000, 0x80000, CRC(9a89529f) SHA1(c4b4b480408c92de0d63a13eb6418c8457432994) )
+	ROM_LOAD16_WORD_SWAP( "c25vzr.p1", 0x000000, 0x80000, CRC(a42cc9cc) SHA1(d2302e9b8845042471c9e78b9c4082cf1278e2e2) )
 	ROM_LOAD16_WORD_SWAP( "c25vzr.p2", 0x080000, 0x80000, CRC(2a34dc8b) SHA1(e737a473293149b280e157cccd4ab0761344f593) )
-	ROM_LOAD16_WORD_SWAP( "c25vzr.p3", 0x100000, 0x80000, CRC(8d65df81) SHA1(f0884e8325f14d48116ec50e67033a598edfe0e2) )
+	ROM_LOAD16_WORD_SWAP( "c25vzr.p3", 0x100000, 0x80000, CRC(82d14a05) SHA1(221ef2d1bbfbdd35da5f97611b89756d35d2b51e) )
 
 	ROM_REGION( 0x400000, "gfx", 0 )
 	ROM_LOAD64_WORD( "c25vzr.c01", 0x000000, 0x80000, CRC(cdf708eb) SHA1(f59399192e04246398c6a472646d0f9c58b47304) )
@@ -47,4 +47,4 @@ ROM_START( dimovzr )
 	ROM_LOAD( "dino.key", 0x00, 0x80, CRC(6cf0c283) SHA1(9da83b20665b565acb7e127a8e78adbcb6629175) )
 ROM_END
 
-GAME( 2026, dimovzr,       dino,     qsound,     dimovzr,  cps_state, init_dino,     ROT0, "ViZoR", "Cadillacs and Dinosaurs (4 Players Edition v0.13)", MACHINE_SUPPORTS_SAVE )
+GAME( 2026, dimovzr,       dino,     qsound,     dimovzr,  cps_state, init_dino,     ROT0, "ViZoR", "Cadillacs and Dinosaurs (4 Players Edition v0.14)", MACHINE_SUPPORTS_SAVE )
