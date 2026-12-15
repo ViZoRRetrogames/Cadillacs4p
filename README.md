@@ -19,7 +19,7 @@
 
 Un hack del arcade *Cadillacs & Dinosaurs* (Capcom, CPS1, 1993) que añade un **cuarto jugador**. El original admite 3. La placa QSound de Capcom ya tenía un puerto para el jugador 4 (lo usa Slam Masters), pero el juego no lo leía. Este hack modifica el programa 68000 y la ROM de gráficos para que los 4 jugadores jueguen a la vez.
 
-Versión actual: **0.12**, sobre el set World `dino` (930201). Se juega en **HBMAME** con el set `dimovzr`, porque el MAME estándar declara el puerto del P4 como "no usado".
+Versión actual: **0.13**, sobre el set World `dino` (930201). Se juega en **HBMAME** con el set `dimovzr`, porque el MAME estándar declara el puerto del P4 como "no usado".
 
 ### Qué cambia
 
@@ -48,7 +48,7 @@ scripts/build.sh salida            # crea salida/dino.zip parcheado (nombres de 
 python3 scripts/mkset.py salida/dino.zip /ruta/a/tu/qsound.zip dimovzr.zip
 ```
 
-`mkset.py` crea el set `dimovzr.zip` para HBMAME y comprueba sus CRC contra el driver. Si todas salen `OK`, tienes la versión 0.12 exacta.
+`mkset.py` crea el set `dimovzr.zip` para HBMAME y comprueba sus CRC contra el driver. Si todas salen `OK`, tienes la versión 0.13 exacta.
 
 Después hay que añadir el set a HBMAME y compilarlo: aplica [`hbmame/dimovzr_hbmame.patch`](hbmame/dimovzr_hbmame.patch) sobre el código de [HBMAME](https://github.com/Robbbert/hbmame). Los pasos, la compilación rápida (solo CPS1) y los controles del P4 están en [`hbmame/LEEME_HBMAME.md`](hbmame/LEEME_HBMAME.md).
 
@@ -80,7 +80,7 @@ Hack de **ViZoR (ViZoR Hacks & Retro)**. Juego original de Capcom. HBMAME es de 
 
 A hack of the arcade game *Cadillacs & Dinosaurs* (Capcom, CPS1, 1993) that adds a **fourth player**. The original supports 3. Capcom's QSound board already had a player 4 input port (Slam Masters uses it), but this game never read it. The hack changes the 68000 program and the graphics ROM so all 4 players can play at once.
 
-Current version: **0.12**, based on the World set `dino` (930201). It runs in **HBMAME** as the `dimovzr` set, because stock MAME marks the P4 port as "unused".
+Current version: **0.13**, based on the World set `dino` (930201). It runs in **HBMAME** as the `dimovzr` set, because stock MAME marks the P4 port as "unused".
 
 ### What changes
 
@@ -109,7 +109,7 @@ scripts/build.sh out               # writes the patched out/dino.zip (MAME names
 python3 scripts/mkset.py out/dino.zip /path/to/your/qsound.zip dimovzr.zip
 ```
 
-`mkset.py` builds the HBMAME set `dimovzr.zip` and checks its CRCs against the driver. If they all say `OK`, you have exactly version 0.12.
+`mkset.py` builds the HBMAME set `dimovzr.zip` and checks its CRCs against the driver. If they all say `OK`, you have exactly version 0.13.
 
 Then add the set to HBMAME and compile it: apply [`hbmame/dimovzr_hbmame.patch`](hbmame/dimovzr_hbmame.patch) to the [HBMAME](https://github.com/Robbbert/hbmame) source. The steps, the fast CPS1-only build and the P4 controls are in [`hbmame/LEEME_HBMAME.md`](hbmame/LEEME_HBMAME.md) (Spanish).
 
