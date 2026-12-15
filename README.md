@@ -33,6 +33,12 @@ Versión actual: **0.14**, sobre el set World `dino` (930201). Se juega en **HBM
 
 Más capturas en [`img/`](img/) (por ejemplo [`p4_demo.gif`](img/p4_demo.gif) y el [coche con el P4](img/v09_coche_4p.png)). El historial detallado por versión y las direcciones de memoria están en [`docs/NOTAS_TECNICAS.md`](docs/NOTAS_TECNICAS.md).
 
+### Novedades
+
+- **0.14:** en la pantalla del jefe con la cuenta atrás, el hueco del jugador que acaba de morir muestra INSERT COIN / JOIN-IN (o PUSH START si hay créditos), igual para los 4 jugadores. En el original ese hueco se quedaba vacío.
+- **0.13:** los carteles JOIN-IN / INSERT COIN / CONTINUE? del P4 salen en su propio hueco. Al continuar, el P4 cambia y elige personaje con su mando y su botón.
+- **0.12:** el P4 continúa con su START; "Let's fly!" en pareja con el P4; el panel del enemigo ya no se corta con el P3 y el P4; siglas del récord para el P4.
+
 ### Cómo funciona (resumen)
 
 El jugador 4 vive en una estructura nueva en `FFB0F4`, liberada al reducir una reserva de objetos de 48 a 45. Internamente usa el **mismo índice que el jugador 3**, así las ~100 tablas indexadas por jugador no se salen de rango. Solo donde importa quién es (mandos, START, créditos, puntos, marcador, objetivos de los enemigos...) se distingue al P4 comparando con `FFB0F4`. El código nuevo va en rellenos de ceros del programa. Los gráficos nuevos van en tiles de kanji que solo usa la versión japonesa.
@@ -93,6 +99,12 @@ Current version: **0.14**, based on the World set `dino` (930201). It runs in **
 - **Difficulty:** with 4 players it uses the 3-player setting, plus a small bonus while P4 is playing (tunable in `patch/p5.s`). With 1 to 3 players the game is unchanged.
 
 More screenshots in [`img/`](img/) (for example [`p4_demo.gif`](img/p4_demo.gif) and [P4 in the car](img/v09_coche_4p.png)). The detailed per-version history and memory addresses are in [`docs/NOTAS_TECNICAS.md`](docs/NOTAS_TECNICAS.md) (Spanish).
+
+### What's new
+
+- **0.14:** on the boss countdown screen, the slot of the player who just died shows INSERT COIN / JOIN-IN (or PUSH START with credits), the same for all 4 players. In the original that slot stayed empty.
+- **0.13:** P4's JOIN-IN / INSERT COIN / CONTINUE? messages appear in its own slot. When continuing, P4 changes and picks a character with its own stick and button.
+- **0.12:** P4 continues with its own START; "Let's fly!" team-ups with P4; the enemy panel no longer gets cut when P3 and P4 play; high score initials for P4.
 
 ### How it works (short version)
 
