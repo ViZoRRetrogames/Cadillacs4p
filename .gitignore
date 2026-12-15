@@ -1,0 +1,21 @@
+# Nada de ROM ni datos de Capcom / no ROMs or Capcom data
+*.zip
+*.bin
+*.key
+*.exe
+*.7z
+*.rar
+roms/
+salida/
+out/
+# Archivos generados al compilar / build outputs
+patch/all.s
+*.log
+prog.asm
+snap/
+cfg/
+nvram/
+mame.out
+wp.log
+vlogo_prev.png
+__pycache__/
