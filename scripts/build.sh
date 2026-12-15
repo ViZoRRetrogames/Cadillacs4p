@@ -10,7 +10,7 @@
 set -e
 cd "$(dirname "$0")/.."
 ROMZIP=${ROMZIP:-roms/dino.zip}
-export VERSION=${VERSION:-0.12}
+export VERSION=${VERSION:-0.13}
 export TXTPAL=${TXTPAL:-28}
 GFXMODS=${GFXMODS:-"tag4 vlogo tag4s"}
 O=${1:?"uso: scripts/build.sh <carpeta_salida> [test]"}
@@ -27,7 +27,7 @@ python3 scripts/gen_sel.py
 
 # 3) Ensamblar y aplicar los parches / assemble and apply patches
 cat patch/p1.s patch/p2.s patch/p3.s patch/p4.s patch/p5.s patch/p6.s patch/p7a.s patch/p7b.s patch/p7c.s \
-    patch/p8.s patch/p9.s patch/p10.s patch/p11.s > patch/all.s
+    patch/p8.s patch/p9.s patch/p10.s patch/p11.s patch/p12.s > patch/all.s
 if [ "$2" == "test" ]; then export TESTP4=1; fi
 python3 scripts/patcher.py prog.bin patch/all.s "$O" "$ROMZIP" > "$O.log"
 grep -i error "$O.log" || true
