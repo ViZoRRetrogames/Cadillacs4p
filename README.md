@@ -17,7 +17,7 @@
 
 ### Qué es
 
-Un hack del arcade *Cadillacs & Dinosaurs* (Capcom, CPS1, 1993) que añade un **cuarto jugador**. El original admite 3. La placa QSound de Capcom ya tenía un puerto para el jugador 4 (lo usa Slam Masters), pero el juego no lo leía. Este hack modifica el programa 68000 y la ROM de gráficos para que los 4 jugadores jueguen a la vez.
+Un hack del arcade *Cadillacs & Dinosaurs* (Capcom, CPS1, 1993) que añade un **cuarto jugador**. El original admite 3. La placa QSound de Capcom ya tenía un puerto para el jugador 4 (lo usa Slam Masters), pero el juego no lo leía. Este hack modifica el programa 68000 y la ROM de gráficos para que los 4 jugadores jueguen a la vez. La **dificultad está adaptada a 4 jugadores**: con el cuarto jugador en partida el juego usa la dificultad de 3 jugadores más un pequeño plus, para compensar que hay uno más.
 
 Versión actual: **0.14**, sobre el set World `dino` (930201). Se juega en **HBMAME** con el set `dimovzr`, porque el MAME estándar declara el puerto del P4 como "no usado".
 
@@ -84,7 +84,7 @@ Hack de **ViZoR (ViZoR Hacks & Retro)**. Juego original de Capcom. HBMAME es de 
 
 ### What it is
 
-A hack of the arcade game *Cadillacs & Dinosaurs* (Capcom, CPS1, 1993) that adds a **fourth player**. The original supports 3. Capcom's QSound board already had a player 4 input port (Slam Masters uses it), but this game never read it. The hack changes the 68000 program and the graphics ROM so all 4 players can play at once.
+A hack of the arcade game *Cadillacs & Dinosaurs* (Capcom, CPS1, 1993) that adds a **fourth player**. The original supports 3. Capcom's QSound board already had a player 4 input port (Slam Masters uses it), but this game never read it. The hack changes the 68000 program and the graphics ROM so all 4 players can play at once. **Difficulty is adapted for 4 players**: with the fourth player in the game it uses the 3-player difficulty plus a small extra bonus, to make up for the additional player.
 
 Current version: **0.14**, based on the World set `dino` (930201). It runs in **HBMAME** as the `dimovzr` set, because stock MAME marks the P4 port as "unused".
 
