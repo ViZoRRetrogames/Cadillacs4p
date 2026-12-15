@@ -19,7 +19,7 @@
 
 Un hack del arcade *Cadillacs & Dinosaurs* (Capcom, CPS1, 1993) que añade un **cuarto jugador**. El original admite 3. La placa QSound de Capcom ya tenía un puerto para el jugador 4 (lo usa Slam Masters), pero el juego no lo leía. Este hack modifica el programa 68000 y la ROM de gráficos para que los 4 jugadores jueguen a la vez.
 
-Versión actual: **0.13**, sobre el set World `dino` (930201). Se juega en **HBMAME** con el set `dimovzr`, porque el MAME estándar declara el puerto del P4 como "no usado".
+Versión actual: **0.14**, sobre el set World `dino` (930201). Se juega en **HBMAME** con el set `dimovzr`, porque el MAME estándar declara el puerto del P4 como "no usado".
 
 ### Qué cambia
 
@@ -32,6 +32,12 @@ Versión actual: **0.13**, sobre el set World `dino` (930201). Se juega en **HBM
 - **Dificultad:** con 4 jugadores se usa la del juego a 3, más un plus pequeño mientras juega el P4 (ajustable en `patch/p5.s`). Con 1 a 3 jugadores el juego no cambia.
 
 Más capturas en [`img/`](img/) (por ejemplo [`p4_demo.gif`](img/p4_demo.gif) y el [coche con el P4](img/v09_coche_4p.png)). El historial detallado por versión y las direcciones de memoria están en [`docs/NOTAS_TECNICAS.md`](docs/NOTAS_TECNICAS.md).
+
+### Novedades
+
+- **0.14:** en la pantalla del jefe con la cuenta atrás, el hueco del jugador que acaba de morir muestra INSERT COIN / JOIN-IN (o PUSH START si hay créditos), igual para los 4 jugadores. En el original ese hueco se quedaba vacío.
+- **0.13:** los carteles JOIN-IN / INSERT COIN / CONTINUE? del P4 salen en su propio hueco. Al continuar, el P4 cambia y elige personaje con su mando y su botón.
+- **0.12:** el P4 continúa con su START; "Let's fly!" en pareja con el P4; el panel del enemigo ya no se corta con el P3 y el P4; siglas del récord para el P4.
 
 ### Cómo funciona (resumen)
 
@@ -48,7 +54,7 @@ scripts/build.sh salida            # crea salida/dino.zip parcheado (nombres de 
 python3 scripts/mkset.py salida/dino.zip /ruta/a/tu/qsound.zip dimovzr.zip
 ```
 
-`mkset.py` crea el set `dimovzr.zip` para HBMAME y comprueba sus CRC contra el driver. Si todas salen `OK`, tienes la versión 0.13 exacta.
+`mkset.py` crea el set `dimovzr.zip` para HBMAME y comprueba sus CRC contra el driver. Si todas salen `OK`, tienes la versión 0.14 exacta.
 
 Después hay que añadir el set a HBMAME y compilarlo: aplica [`hbmame/dimovzr_hbmame.patch`](hbmame/dimovzr_hbmame.patch) sobre el código de [HBMAME](https://github.com/Robbbert/hbmame). Los pasos, la compilación rápida (solo CPS1) y los controles del P4 están en [`hbmame/LEEME_HBMAME.md`](hbmame/LEEME_HBMAME.md).
 
@@ -80,7 +86,7 @@ Hack de **ViZoR (ViZoR Hacks & Retro)**. Juego original de Capcom. HBMAME es de 
 
 A hack of the arcade game *Cadillacs & Dinosaurs* (Capcom, CPS1, 1993) that adds a **fourth player**. The original supports 3. Capcom's QSound board already had a player 4 input port (Slam Masters uses it), but this game never read it. The hack changes the 68000 program and the graphics ROM so all 4 players can play at once.
 
-Current version: **0.13**, based on the World set `dino` (930201). It runs in **HBMAME** as the `dimovzr` set, because stock MAME marks the P4 port as "unused".
+Current version: **0.14**, based on the World set `dino` (930201). It runs in **HBMAME** as the `dimovzr` set, because stock MAME marks the P4 port as "unused".
 
 ### What changes
 
@@ -93,6 +99,12 @@ Current version: **0.13**, based on the World set `dino` (930201). It runs in **
 - **Difficulty:** with 4 players it uses the 3-player setting, plus a small bonus while P4 is playing (tunable in `patch/p5.s`). With 1 to 3 players the game is unchanged.
 
 More screenshots in [`img/`](img/) (for example [`p4_demo.gif`](img/p4_demo.gif) and [P4 in the car](img/v09_coche_4p.png)). The detailed per-version history and memory addresses are in [`docs/NOTAS_TECNICAS.md`](docs/NOTAS_TECNICAS.md) (Spanish).
+
+### What's new
+
+- **0.14:** on the boss countdown screen, the slot of the player who just died shows INSERT COIN / JOIN-IN (or PUSH START with credits), the same for all 4 players. In the original that slot stayed empty.
+- **0.13:** P4's JOIN-IN / INSERT COIN / CONTINUE? messages appear in its own slot. When continuing, P4 changes and picks a character with its own stick and button.
+- **0.12:** P4 continues with its own START; "Let's fly!" team-ups with P4; the enemy panel no longer gets cut when P3 and P4 play; high score initials for P4.
 
 ### How it works (short version)
 
@@ -109,7 +121,7 @@ scripts/build.sh out               # writes the patched out/dino.zip (MAME names
 python3 scripts/mkset.py out/dino.zip /path/to/your/qsound.zip dimovzr.zip
 ```
 
-`mkset.py` builds the HBMAME set `dimovzr.zip` and checks its CRCs against the driver. If they all say `OK`, you have exactly version 0.13.
+`mkset.py` builds the HBMAME set `dimovzr.zip` and checks its CRCs against the driver. If they all say `OK`, you have exactly version 0.14.
 
 Then add the set to HBMAME and compile it: apply [`hbmame/dimovzr_hbmame.patch`](hbmame/dimovzr_hbmame.patch) to the [HBMAME](https://github.com/Robbbert/hbmame) source. The steps, the fast CPS1-only build and the P4 controls are in [`hbmame/LEEME_HBMAME.md`](hbmame/LEEME_HBMAME.md) (Spanish).
 
