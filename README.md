@@ -74,6 +74,10 @@ Después hay que añadir el set a HBMAME y compilarlo: aplica [`hbmame/dimovzr_h
 
 Probado con partidas automáticas de 3 y 4 jugadores en MAME y con mandos reales del P4 en HBMAME. Falta revisar el final del juego y afinar la dificultad con más partidas a mano. Ver las limitaciones en las [notas técnicas](docs/NOTAS_TECNICAS.md#limitaciones-conocidas-lo-que-falta).
 
+### Licencia
+
+[CC BY-NC-SA 4.0](LICENSE): puedes compartir y modificar este trabajo citando a ViZoR, sin uso comercial y con la misma licencia. Cubre solo el código, las herramientas, los gráficos nuevos y la documentación del hack; *Cadillacs & Dinosaurs* y sus datos son de Capcom. Los archivos derivados de HBMAME siguen su licencia.
+
 ### Créditos
 
 Hack de **ViZoR (ViZoR Hacks & Retro)**. Juego original de Capcom. HBMAME es de Robbbert y sus colaboradores; `hbmame/build_rapido/dimo.lua` deriva de su `hbmame.lua` (GPL-2.0).
@@ -140,6 +144,10 @@ Then add the set to HBMAME and compile it: apply [`hbmame/dimovzr_hbmame.patch`]
 ### Status and to do
 
 Tested with automated 3- and 4-player runs in MAME and with real P4 controls in HBMAME. Still to do: check the game ending and fine-tune difficulty after more hands-on play. See the known limitations in the [technical notes](docs/NOTAS_TECNICAS.md#limitaciones-conocidas-lo-que-falta).
+
+### License
+
+[CC BY-NC-SA 4.0](LICENSE): you may share and adapt this work with credit to ViZoR, for non-commercial use only and under the same license. It covers only the hack's code, tools, new graphics and documentation; *Cadillacs & Dinosaurs* and its data belong to Capcom. Files derived from HBMAME follow its license.
 
 ### Credits
 
